@@ -1,0 +1,130 @@
+.drink-1 {
+    width: 400px;
+    height: 675px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 4px solid #986a00;
+    display: inline-block;
+    box-shadow: 10px 10px 10px #ccc;
+    background-color: #fff;
+}
+
+.drink-img1 {
+    display: block;
+    width: 400px;
+    height: 340px;
+    background-color: black;
+    overflow: hidden;
+    border-bottom: 4px solid #986a00;
+    background-image: url(coffee_1.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.drink-img2 {
+    display: block;
+    width: 400px;
+    height: 340px;
+    background-color: black;
+    overflow: hidden;
+    border-bottom: 4px solid #986a00;
+    background-image: url(coffee_2.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.drink-img3 {
+    display: block;
+    width: 400px;
+    height: 340px;
+    background-color: black;
+    overflow: hidden;
+    border-bottom: 4px solid #986a00;
+    background-image: url(coffee_3.jpeg);
+    background-size: cover;
+    background-position: center;
+}
+
+.drink-info {
+    display: block;
+    width: 400px;
+    height: 340;
+    line-height: 2;
+    letter-spacing: 2px;
+}
+
+.drink-price {
+    font-size: 24px;
+    margin-bottom: 1px;
+    margin-top: 1px;
+}
+
+.drink-title {
+    margin-bottom: 2px;
+    padding-bottom: 2px;
+}
+
+.drink-description {
+    margin-bottom: 4px;
+}
+
+.drink-request-button {
+    color: #fff;
+    letter-spacing: 3px;
+    background-color: #986a00;
+    width: 100px;
+    height: 40px;
+    border-radius: 50px;
+    border: none;
+}
+
+.media {
+    width: 350px;
+    height: 500px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    display: inline-block;
+    border: 3px solid black;
+    background-color: #fff;
+    line-height: 3;
+    letter-spacing: 2px;
+}
+
+.social-media-name {
+    line-height: 0;
+    letter-spacing: 0;
+}
+
+.media img {
+    height: 120px;
+}
+
+.media.insta {
+    background-color: #ee3c5a;
+    color: #fff;
+    border-color: #ee3c5a;
+}
+
+.read-more-button {
+    width: 200px;
+    color: #fff;
+    font-size: 20px;
+    border: none;
+    background-color: #000;
+    height: 50px;
+    border-radius: 50px;
+}
+
+.insta button {
+    width: 200px;
+    background-color: #fff;
+    font-size: 20px;
+    border: none;
+    color: #ee3c5a;
+    height: 50px;
+    border-radius: 50px;
+}
+
+.social-media-name {
+    margin: 40px;
+}
